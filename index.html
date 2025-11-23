@@ -1,17 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-       <style type="text/tailwindcss">
-      @theme {
-        --color-clifford: #da373d;
-      }
-    </style>
+    <title>VibeSpace</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="./css folder/style.css">
 </head>
+
 <body>
-    <h1>Home Page</h1>
+
+    <aside class="sidebar">
+        <div class="logo">
+            <a href="#">
+                <img src="./pic/Screenshot_2025-11-23_002418-removebg-preview.png" alt="VibeSpace Logo">
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a class="active" onclick="renderHome()"><i class="fa-solid fa-house"></i> HOME</a></li>
+            <li><a onclick="profile()"><i class="fa-solid fa-address-card"></i> PROFILE</a></li>
+            <li><a onclick="post()"><i class="fa-solid fa-plus"></i> CREATE POST</a></li>
+            <li><a onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> LOGOUT</a></li>
+        </ul>
+
+        <div class="search-bar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search Post">
+        </div>
+
+        <div class="trending">
+            <h2>Trending Posts</h2>
+            <div class="post">
+                <p>Lorem ipsum dolor sit amet.</p><span>❤20</span>
+            </div>
+            <div class="post">
+                <p>Lorem ipsum dolor sit amet.</p><span>❤65</span>
+            </div>
+            <div class="post">
+                <p>Lorem ipsum dolor sit amet.</p><span>❤56</span>
+            </div>
+            <div class="post">
+                <p>Lorem ipsum dolor sit amet.</p><span>❤24</span>
+            </div>
+        </div>
+    </aside>
+
+
+    <main id="main">
+
+        <header>
+            <ul>
+                <li><a href="#" class="active">FEED</a></li>
+                <li><a href="#">PEOPLE</a></li>
+                <li><a href="#" onclick="profile()">PROFILE</a></li>
+            </ul>
+        </header>
+
+        <section class="create-post">
+            <i class="fa-solid fa-circle-user"></i>
+            <input type="text" placeholder="What's on your mind?">
+            <i class="fa-solid fa-plus" onclick="post()" style="cursor: pointer;"></i>
+        </section>
+
+        <section class="follow-people">
+            <h2>Follow People</h2>
+            <div class="cards">
+                <div class="friend-card">
+                    <img src="./pic/12.jpg" alt="profile" class="profile-pic">
+                    <h3 class="name">Umar Farooq</h3>
+                    <p class="profession">Web Developer</p>
+                    <button class="follow-btn">+ Follow</button>
+                </div>
+
+                <div class="friend-card">
+                    <img src="./pic/12.jpg" alt="profile" class="profile-pic">
+                    <h3 class="name">Umar Farooq</h3>
+                    <p class="profession">Web Developer</p>
+                    <button class="follow-btn">+ Follow</button>
+                </div>
+
+                <div class="friend-card">
+                    <img src="./pic/12.jpg" alt="profile" class="profile-pic">
+                    <h3 class="name">Umar Farooq</h3>
+                    <p class="profession">Web Developer</p>
+                    <button class="follow-btn">+ Follow</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="feed" class="feed-section cards">
+        </section>
+
+    </main>
+
+    <script src="./app.js"></script>
+
 </body>
+
 </html>
